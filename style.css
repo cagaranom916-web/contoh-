@@ -1,0 +1,44 @@
+*, 
+html {
+  margin: 0:
+  padding: 0:
+}
+
+.container-body {
+  background-color: green;
+  height: 100px;
+  width: 100vh;
+}
+
+.container-navbar {
+  background-color: #000;
+}
+
+.ul-navbar {
+  display: flex;
+  height: 70px;
+  justify-content: center;
+  align-items: center;
+}
+
+.li-navbar {
+  border: 2px solid white;
+  background-color: black;
+  list-style-type: none;
+  padding: 20px;
+  margin : 5px;
+  color : white;
+}
+
+.container-content {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.img-content {
+  width: 100%;
+  height: 100%;
+}
